@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Image ➜ PDF Converter</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<!-- Header -->
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="brand">
+				<span class="logo">IMG</span>
+				<h1>Image ➜ PDF Converter</h1>
+			</div>
+		</div>
+	</header>
+
+	<!-- Main Content -->
+	<main class="container">
+		<!-- Hero Section -->
+		<section class="hero card">
+			<div class="hero-text">
+				<h2>Convert Images to PDF</h2>
+				<p>Upload multiple images, preview them, and download high-quality PDFs instantly.</p>
+
+				<div class="controls">
+					<label class="file-btn" for="fileInput">Choose Images</label>
+					<input id="fileInput" type="file" accept="image/*" multiple hidden />
+					<button id="convertBtn" class="primary" disabled>Convert to PDF</button>
+					<button id="clearBtn" class="ghost" disabled>Clear</button>
+				</div>
+
+				<p id="helperText" class="helper">Select one or more images. Thumbnails will appear below.</p>
+				<p id="countText" class="count"></p>
+			</div>
+
+			<!-- Preview Grid -->
+			<div id="previewGrid" class="grid"></div>
+			<div id="message" class="message" role="status" aria-live="polite"></div>
+		</section>
+
+		<!-- Info Section -->
+		<section class="info-grid">
+			<div class="card info-block">
+				<h3>Fast Conversion</h3>
+				<p>Supports multiple images, clean previews, and crisp PDFs with just one click.</p>
+			</div>
+
+			<div class="card info-block">
+				<h3>Local Storage</h3>
+				<p>Files are saved locally in <code>images/</code> and <code>pdf/</code> for easy access.</p>
+			</div>
+
+			<div class="card info-block">
+				<h3>How It Works</h3>
+				<ol>
+					<li>Select your images.</li>
+					<li>Preview thumbnails instantly.</li>
+					<li>Click convert and download your PDF.</li>
+				</ol>
+			</div>
+		</section>
+	</main>
+
+	<!-- Script -->
+	<script src="script.js"></script>
+</body>
+</html>
